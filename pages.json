@@ -1,0 +1,132 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "股市助手",
+        "enablePullDownRefresh": true,
+        "navigationBarBackgroundColor": "#1a1a2e",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/strategy/strategy",
+      "style": {
+        "navigationBarTitleText": "投资策略",
+        "navigationBarBackgroundColor": "#1a1a2e",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/strategy-edit/strategy-edit",
+      "style": {
+        "navigationBarTitleText": "策略编辑",
+        "navigationBarBackgroundColor": "#1a1a2e",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/backtest/backtest",
+      "style": {
+        "navigationBarTitleText": "回测分析",
+        "navigationBarBackgroundColor": "#1a1a2e",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/portfolio/portfolio",
+      "style": {
+        "navigationBarTitleText": "投资组合",
+        "navigationBarBackgroundColor": "#1a1a2e",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/profile/profile",
+      "style": {
+        "navigationBarTitleText": "个人中心",
+        "navigationBarBackgroundColor": "#1a1a2e",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/search/search",
+      "style": {
+        "navigationBarTitleText": "搜索",
+        "navigationBarBackgroundColor": "#1a1a2e",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/stockDetail/stockDetail",
+      "style": {
+        "navigationBarTitleText": "股票详情",
+        "navigationBarBackgroundColor": "#1a1a2e",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/stockHistory/stockHistory",
+      "style": {
+        "navigationBarTitleText": "历史行情",
+        "navigationBarBackgroundColor": "#1a1a2e",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/follow/follow",
+      "style": {
+        "navigationBarTitleText": "关注列表",
+        "navigationBarBackgroundColor": "#1a1a2e",
+        "navigationBarTextStyle": "white"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "股市助手",
+    "navigationBarBackgroundColor": "#1a1a2e",
+    "backgroundColor": "#0f0f23"
+  },
+  "usingComponents": {
+    "ec-canvas": "/components/ec-canvas/ec-canvas"
+  },
+  "tabBar": {
+    "color": "#8a8a8a",
+    "selectedColor": "#00d4aa",
+    "borderStyle": "black",
+    "backgroundColor": "#16213e",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+//        "iconPath": "",
+//        "selectedIconPath": "",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/follow/follow",
+//        "iconPath": "",
+//        "selectedIconPath": "",
+        "text": "关注"
+      },
+      {
+        "pagePath": "pages/backtest/backtest",
+//        "iconPath": "",
+//        "selectedIconPath": "",
+        "text": "回测"
+      },
+      {
+        "pagePath": "pages/portfolio/portfolio",
+//        "iconPath": "",
+//        "selectedIconPath": "",
+        "text": "组合"
+      },
+      {
+        "pagePath": "pages/profile/profile",
+//        "iconPath": "",
+//        "selectedIconPath": "",
+        "text": "我的"
+      }
+    ]
+  }
+}

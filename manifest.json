@@ -1,0 +1,21 @@
+{
+    "name" : "mini_stock",
+    "appid" : "__UNI__0DCC206",
+    "description" : "",
+    "versionName" : "1.0.0",
+    "versionCode" : "100",
+    "transformPx" : false,
+    "platforms" : {
+        "mp-weixin" : {
+            "appid" : "",
+            "setting" : {
+                "urlCheck" : false
+            },
+            "usingComponents": true
+        }
+    },
+    "mp-weixin" : {
+        "appid" : "wxd337e77b2899d87c",
+        "usingComponents": true
+    }
+}
